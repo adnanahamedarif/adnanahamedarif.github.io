@@ -53,6 +53,10 @@ jobs:
     needs: build
 
     steps:
+<<<<<<< HEAD
       - name: Deploy to GitHub Pages
+=======
+      - name: Deploy
+>>>>>>> 3dd13bf (Add GitHub Pages deployment workflow)
         id: deployment
         uses: actions/deploy-pages@v4
